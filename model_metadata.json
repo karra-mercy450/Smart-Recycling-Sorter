@@ -1,0 +1,21 @@
+{
+    "project": "Smart Recycling Sorter",
+    "model": "MobileNetV2 Fine-tuned",
+    "image_size": [
+        224,
+        224
+    ],
+    "classes": [
+        "cardboard",
+        "glass",
+        "metal",
+        "paper",
+        "plastic",
+        "trash"
+    ],
+    "test_accuracy": 0.8184210658073425,
+    "test_loss": 0.57784503698349,
+    "training_images": 1768,
+    "validation_images": 379,
+    "testing_images": 380
+}
