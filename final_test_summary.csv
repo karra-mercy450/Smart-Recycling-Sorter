@@ -1,0 +1,2 @@
+Best Model,Test Accuracy (%),Test Loss,Macro F1,Weighted F1,Training Images,Validation Images,Testing Images
+MobileNetV2 Fine-tuned,81.84,0.5778,0.7868,0.8196,1768,379,380
